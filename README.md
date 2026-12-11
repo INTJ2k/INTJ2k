@@ -54,11 +54,6 @@
 ## 📊 GitHub Stats
 
 <p>
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=INTJ2k&show_icons=true&theme=dark&hide_border=true&bg_color=0D1117&title_color=ff5fa8&icon_color=6fd6ff" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=INTJ2k&layout=compact&theme=dark&hide_border=true&bg_color=0D1117&title_color=ff5fa8" />
-</p>
-
-<p>
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=INTJ2k&theme=dark&hide_border=true&background=0D1117&ring=ff5fa8&fire=6fd6ff&currStreakLabel=ff5fa8" />
 </p>
 
@@ -69,14 +64,6 @@
 - 📻 **[Dispatch-Radio](https://github.com/INTJ2k/Dispatch-Radio)** — A Windows app with a Saudi Arabic interface. Closed source.
 - 🗺️ **[GTA-VI-RADAR-App](https://github.com/INTJ2k/GTA-VI-RADAR-App)** — A Windows desktop app for following GTA VI news. Closed source.
 - 🧹 **[AMwipe-Tool](https://github.com/INTJ2k/AMwipe-Tool)** — A clean-up utility for Windows.
-
----
-
-## 🏆 Trophies
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=INTJ2k&theme=onedark&no-frame=true&column=7&margin-w=5" />
-</p>
 
 ---
 
