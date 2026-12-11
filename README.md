@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=FF5FA8&center=true&vCenter=true&width=600&lines=Self-taught+developer;Building+Windows+tools+%26+clean+systems;Arabic+UI%2FUX+%7C+dark+theme+lover;Always+learning%2C+always+improving" alt="typing" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=FF5FA8&center=true&vCenter=true&width=600&lines=Self-taught+developer;FiveM+scripter+(GTA+V+%2F+VI);Building+Windows+tools+%26+clean+systems;Arabic+UI%2FUX+%7C+dark+theme+lover;Always+learning%2C+always+improving" alt="typing" />
 </p>
 
 <p align="center">
@@ -21,12 +21,13 @@
 
 ---
 
-###🧑‍💻 About Me
+## 💻 About Me
 
 - 💡 I enjoy building practical systems and improving existing tools.
 - 🚀 I focus on clean, simple, and efficient code.
 - 🌙 I prefer dark UI/UX and minimalistic designs.
 - 🇸🇦 I build apps with a Saudi Arabic interface.
+- 🎮 I write FiveM scripts for GTA V (roleplay servers), and I build tools for GTA VI.
 - 🎯 Always working on new ideas and personal projects.
 
 ---
@@ -37,7 +38,7 @@
 - **Frontend:** HTML, CSS, React (basic)
 - **Desktop Tools:** Python desktop apps (pywebview / Nuitka), closed-source Windows builds
 - **Backend:** REST APIs, Cloudflare Workers, JSON-based systems
-- **Game Development:** FiveM scripting (Lua / JS / NUI)
+- **Game Development:** FiveM scripting for **GTA V** — Lua / JS / NUI, roleplay scripts, resources & UIs; and building tools for **GTA VI**
 - **Discord Tools:** Bots, automation, utilities
 
 ---
