@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff5fa8,100:6fd6ff&height=200&section=header&text=AYMAN&fontColor=ffffff&fontSize=70&animation=fadeIn" />
+  <img src="banner.gif" alt="AYMAN" width="100%" />
 </p>
 
 <p align="center">
@@ -17,6 +17,7 @@
 
 <p align="center">
   <a href="https://discord.gg/ardip"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://dispatcharabic.com"><img src="https://img.shields.io/badge/dispatcharabic.com-ff3d8b?style=for-the-badge" alt="dispatcharabic.com" /></a>
 </p>
 
 ---
@@ -61,9 +62,14 @@
 
 ## ⭐ Featured Projects
 
-- 📻 **[Dispatch-Radio](https://github.com/INTJ2k/Dispatch-Radio)** — A Windows app with a Saudi Arabic interface. Closed source.
-- 🗺️ **[GTA-VI-RADAR-App](https://github.com/INTJ2k/GTA-VI-RADAR-App)** — A Windows desktop app for following GTA VI news. Closed source.
-- 🧹 **[AMwipe-Tool](https://github.com/INTJ2k/AMwipe-Tool)** — A clean-up utility for Windows.
+<p align="center">
+  <a href="https://github.com/INTJ2k/Dispatch-Launcher"><img src="https://raw.githubusercontent.com/INTJ2k/Dispatch-Launcher/main/banner.gif" alt="Dispatch Launcher" width="49%" /></a>
+  <a href="https://github.com/INTJ2k/Ayman-ReShade"><img src="https://raw.githubusercontent.com/INTJ2k/Ayman-ReShade/main/banner.gif" alt="Ayman ReShade" width="49%" /></a>
+  <a href="https://dispatcharabic.com"><img src="dispatch-project.gif" alt="Dispatch Project website" width="49%" /></a>
+  <a href="https://github.com/INTJ2k/Dispatch-Radio"><img src="https://raw.githubusercontent.com/INTJ2k/Dispatch-Radio/main/banner.gif" alt="Dispatch Radio" width="49%" /></a>
+  <a href="https://github.com/INTJ2k/GTA-VI-RADAR-App"><img src="https://raw.githubusercontent.com/INTJ2k/GTA-VI-RADAR-App/main/banner.gif" alt="GTA VI Radar" width="49%" /></a>
+  <a href="https://github.com/INTJ2k/AMwipe-Tool"><img src="https://raw.githubusercontent.com/INTJ2k/AMwipe-Tool/main/banner.gif" alt="AMwipe Tool" width="49%" /></a>
+</p>
 
 ---
 
