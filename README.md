@@ -1,9 +1,9 @@
 <p align="center">
-  <img src="banner.gif" alt="AYMAN" width="100%" />
+  <a href="https://github.com/INTJ2k/Dockside"><img src="banner.jpg" alt="AYMAN, maker of Dockside" width="100%" /></a>
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=FF5FA8&center=true&vCenter=true&width=600&lines=Self-taught+developer;FiveM+scripter+(GTA+V+%2F+VI);Building+Windows+tools+%26+clean+systems;Arabic+UI%2FUX+%7C+dark+theme+lover;Always+learning%2C+always+improving" alt="typing" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=ff4a1c&center=true&vCenter=true&width=600&lines=Maker+of+Dockside;Self-taught+developer;FiveM+scripter+(GTA+V+%2F+VI);Building+Windows+tools+%26+clean+systems;Arabic+UI%2FUX+%7C+dark+theme+lover;Always+learning%2C+always+improving" alt="typing" />
 </p>
 
 <p align="center">
@@ -12,12 +12,27 @@
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=INTJ2k&label=Profile%20views&color=ff5fa8&style=flat" alt="profile views" />
+  <img src="https://komarev.com/ghpvc/?username=INTJ2k&label=Profile%20views&color=ff4a1c&style=flat" alt="profile views" />
 </p>
 
 <p align="center">
-  <a href="https://discord.gg/ardip"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
-  <a href="https://dispatcharabic.com"><img src="https://img.shields.io/badge/dispatcharabic.com-ff3d8b?style=for-the-badge" alt="dispatcharabic.com" /></a>
+  <a href="https://github.com/INTJ2k/Dockside"><img src="https://img.shields.io/badge/Dockside-ff4a1c?style=for-the-badge" alt="Dockside" /></a>
+  <a href="https://dockside-launcher.pages.dev"><img src="https://img.shields.io/badge/Website-1f2123?style=for-the-badge" alt="Dockside website" /></a>
+  <a href="https://discord.gg/9CXG43A4x3"><img src="https://img.shields.io/badge/Discord-1f2123?style=for-the-badge&logo=discord&logoColor=white" alt="Dockside Discord" /></a>
+  <a href="https://dispatcharabic.com"><img src="https://img.shields.io/badge/dispatcharabic.com-1f2123?style=for-the-badge" alt="dispatcharabic.com" /></a>
+</p>
+
+---
+
+## Dockside
+
+<p align="center">
+  <a href="https://github.com/INTJ2k/Dockside"><img src="https://raw.githubusercontent.com/INTJ2k/Dockside/main/banner.gif" alt="Dockside. Every port. One place." width="100%" /></a>
+</p>
+
+<p align="center">
+  My main project: one Windows launcher for the PC ports of GTA VI.<br>
+  It downloads a port, checks it, sets it up and starts it. Settings, saves, mods and fixes are in the same window.
 </p>
 
 ---
@@ -55,12 +70,12 @@
 ## 📊 GitHub Stats
 
 <p>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=INTJ2k&theme=dark&hide_border=true&background=0D1117&ring=ff5fa8&fire=6fd6ff&currStreakLabel=ff5fa8" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=INTJ2k&theme=dark&hide_border=true&background=0D1117&ring=ff4a1c&fire=ff4a1c&currStreakLabel=ff4a1c" />
 </p>
 
 ---
 
-## ⭐ Featured Projects
+## ⭐ More Projects
 
 <p align="center">
   <a href="https://github.com/INTJ2k/Dispatch-Launcher"><img src="https://raw.githubusercontent.com/INTJ2k/Dispatch-Launcher/main/banner.gif" alt="Dispatch Launcher" width="49%" /></a>
